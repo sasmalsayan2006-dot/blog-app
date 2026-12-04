@@ -1,16 +1,83 @@
-# React + Vite
+BlogSpace – React Blog Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive Blog Application built using React.js and JSON Server. Users can create, view, edit, delete, and search blog posts.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Create new blog posts
+- View complete blog details
+- Edit existing blog posts
+- Delete blog posts
+- Search blogs by keyword
+- Add blog title, author, category and content
+- Add image and video URLs
+- Maximum 1000-word content validation
+- Loading indicator
+- API error handling
+- Empty blog state message
+- Responsive user interface
+- REST API integration using Axios
 
-## React Compiler
+Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Axios
+- JSON Server
+- Lucide React
+- Vite
 
-## Expanding the Oxlint configuration
+Installation & Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone the Repository
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+2. Open Project Folder
+
+cd blog-app
+
+3. Install Dependencies
+
+npm install
+
+4. Start JSON Server
+
+npx json-server db.json --port 5000
+
+API URL:
+
+http://localhost:5000/blogs
+
+5. Start React Application
+
+Open another terminal and run:
+
+npm run dev
+
+Open the local URL shown in the terminal.
+
+Project Structure
+
+blog-app/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── api.js
+│   └── main.jsx
+├── db.json
+├── package.json
+└── README.md
+
+Author
+
+Sayan Sasmal
+
+BCA Student
+
+Project Type
+
+React.js CRUD Assignment
